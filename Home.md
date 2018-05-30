@@ -1,4 +1,4 @@
-## Learning Trajectories visualization wiki!
+# Learning Trajectories visualization wiki
 
 ## Status: Active
 
